@@ -62,20 +62,27 @@ algoritma tersebut juga menyelesaikan problem-problem yang cukup menarik atau ko
 4. Setiap tahapan pencarian kita akan memantau posisi dari array nya 
 digambarkan  bahwa listnya, yang paling depan disebut low index dan index yang paling belakang disebut high index. 
 Dengan codingnya :
+```
 low = 0
 high = len(list)-1
+```
 Jika listnya 4 maka index terakhirnya adalah 3 maka indexnya 0,1,2,3.
 * Mengecek elemen pada posisi tengah caranya adalah :
+```
 mid = (low/high)/2
 guess = list[mid]
+```
 Elemen yang akan kita periksa adalah elemen pada mid dan dimasukkan dalam variabel guess, nilai - akan dibulatkan otomatis oleh python ketika hasil penjumlahan low dan high tidak berupa bilangan bulat. 
 * Jika guess nya itu low dan guess lebih kecil dari item maka perlu disesuaikan dengan 
+```
 if guess < item:
   low = mid + 1
+```
 * Kalau guess terlalu tinggi maka perlu update high index nya.
 
 **Binary Seacrh in Python**
-Dengan codingnya : 
+Dengan codingnya :
+``` 
 def binary_seacrh(list,item):
   low = 0
   high = len(list)-1
@@ -93,7 +100,7 @@ def binary_seacrh(list,item):
 
 my_list = [1,3,5,7,9]
 print(binary_seacrh(my_list,3))
-
+```
 Output yang akan tampil adalah : 1
  
 
